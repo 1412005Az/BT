@@ -1,0 +1,2 @@
+Đây là đoạn văn bản được ghi vào tập tin.
+Chúc bạn học Python vui vẻ!

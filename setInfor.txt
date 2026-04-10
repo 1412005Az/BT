@@ -1,0 +1,3 @@
+Tên:nhân
+ Tuoi:21
+ Email:2
